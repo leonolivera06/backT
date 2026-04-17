@@ -4,7 +4,7 @@ const app = express();
 const PORT = process.env.PORT || 3000;
 
 app.use(cors({
-  origin: 'front-t-eight.vercel.app'
+  origin: 'https://front-t-eight.vercel.app'
 }));
 
 app.get('/', (req, res) => {
